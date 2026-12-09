@@ -7,6 +7,7 @@ import streamlit as st
 
 import inventory
 from chat_assistant import REMINDER_DAYS, expiry_text, handle_message
+from smart_chat import smart_handle_message
 from inventory import expiring_items, receipt_saved_at, undo_last
 from receipt_service import receipt_fingerprint, scan_receipt, save_reviewed_items
 from ui.inventory_editor import inventory_dialog, open_inventory
@@ -79,7 +80,7 @@ def send_text(text):
     """Add the user's message, ask Rahul's chat assistant, and add its reply."""
     st.session_state.messages.append(new_message("user", text))
     # If the assistant asked which item was meant, send that question back with the answer
-    reply = handle_message(text, pending=st.session_state.get("chat_pending"))
+    reply = smart_handle_message(text, pending=st.session_state.get("chat_pending"))
     st.session_state.chat_pending = reply.get("pending")
     # Offer Undo when the message changed the inventory (but not after an undo)
     can_undo = bool(reply.get("changed")) and reply.get("action") != "undo"
