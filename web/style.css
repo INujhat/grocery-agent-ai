@@ -27,3 +27,22 @@ h1{font:700 clamp(30px,4vw,46px)/1.12 Georgia,serif;letter-spacing:-1.2px}h2{fon
 .narrative b{display:block;margin-bottom:6px}.narrative span{font-size:12px;line-height:1.5;color:#786f75}
 footer{display:flex;justify-content:space-between;gap:14px;border-top:1px dashed #ddd2dc;margin-top:30px}
 @media(max-width:700px){.narrative{grid-template-columns:1fr}.header-note{font-size:10px}.builder-note{padding:19px}.hero:after{opacity:.45}footer{display:block}footer span{display:block;margin:8px 0}}
+
+/* Final design pass: ink + terracotta, paper and notebook geometry, not template purple */
+:root{--green:#304c5a;--bg:#faf8f2;--text:#26333a;--muted:#647077;--line:#deded6}
+body{background:repeating-linear-gradient(to bottom,transparent 0,transparent 36px,#bec8cf20 37px),#faf8f2}
+header{background:#fbfaf6;border-bottom:2px solid #ded8cd}
+.brand{color:#243b44}.header-note{color:#676d6c}.handwritten{color:#be714d}
+.tabs{border-bottom:1px dashed #cfc8ba}.tabs button{border:1px solid #dcd9d3;color:#4e6066;background:#fffdf7}
+.tabs .on{background:#294654;color:white;transform:rotate(-1deg)}
+.card{border:1px solid #d8d8d1;box-shadow:3px 3px 0 #e5e1d7;background:#fffefb}
+.hero{background:#f1e7d9;border:1px solid #ded0bd}.hero:after{color:#b16f50}
+.primary{background:#294654;color:#fff}.secondary{color:#294654;background:#e5ecec}
+.product{border-color:#dddcd5;background:#fffefb}.product:hover{background:#f3eee3;border-color:#bf927a}
+.product small{color:#9c6046}.muted{color:#69767b}
+.feature-kicker{color:#ac6645}.builder-note{background:#fff9ed;border-color:#bfa487}
+.builder-note:before{background:#faf8f2;color:#92624e}.builder-note small{color:#5e6970}
+.narrative div{background:#fffdfa;border-left-color:#c27b55}.narrative span{color:#59696c}
+.bubble{background:#e6edec;color:#26333a}.bubble.user{background:#294654;color:white}
+.chips button{background:#e5ecec;color:#294654}.notice{background:#f9efdd;border-left-color:#b87b47}
+.store,.meal{background:#fffefa}
